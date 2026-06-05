@@ -24,7 +24,7 @@ function InfoBar() {
         <div>
           <p className="text-xl">📞</p>
           <a href="tel:+917007081440">
-            +91 83032 30311
+            +91 70070 81440
           </a>
         </div>
 
